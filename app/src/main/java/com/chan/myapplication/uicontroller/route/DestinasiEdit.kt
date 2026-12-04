@@ -1,4 +1,9 @@
 package com.chan.myapplication.uicontroller.route
 
-object DestinasiEdit {
+import com.chan.myapplication.R
+
+object DestinasiEdit: DestinasiNavigasi {
+    override val route = "item_edit"
+    override val titleRes = R.string.edit_siswa
+
 }
