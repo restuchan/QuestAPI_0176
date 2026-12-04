@@ -1,6 +1,7 @@
 @file:OptIn(InternalSerializationApi::class)
 package com.chan.myapplication.viewmodel
 
+import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import com.chan.myapplication.modeldata.DataSiswa
@@ -20,4 +21,10 @@ class DetailViewModel(savedStateHandle: SavedStateHandle,private val repositoryD
     ViewModel() {
 
     private val idSiswa: Int = checkNotNull(savedStateHandle[DestinasiDetail.itemIdArg])
+    var statusUIDetail: StatusUIDetail by mutableStateOf(statusUIDetail.Loading)
+        private set
+
+    init {
+
+    }
 }
